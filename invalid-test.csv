@@ -1,0 +1,2 @@
+customer_id,tenure_months,monthly_charge,tickets,contract,churn
+CUSTOMER-TEST, -5,500,2,Monthly,0
